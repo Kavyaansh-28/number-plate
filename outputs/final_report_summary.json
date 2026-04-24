@@ -1,0 +1,76 @@
+{
+  "DATASET SUMMARY": {
+    "train_samples": 772,
+    "validation_samples": 166,
+    "test_samples": 166,
+    "vocabulary_size": 37,
+    "max_plate_length": 10
+  },
+  "MODEL ARCHITECTURE": {
+    "cnn_backbone": "EfficientNetB2",
+    "feature_dimensions": "7 x 7 x 1408 -> 49 x 256",
+    "transformer_blocks": 4,
+    "attention_heads": 8,
+    "total_parameters": 11246375
+  },
+  "COMPUTER VISION PREPROCESSING": {
+    "segmentation": "Otsu thresholding + morphology + contour filtering + region growing",
+    "feature_detection": "Harris corner detector",
+    "perspective_correction": "Enabled for best quadrilateral candidate"
+  },
+  "TRAINING RESULTS": {
+    "best_training_loss": 1.9693094635009765,
+    "best_validation_loss": 2.4382472038269043,
+    "final_character_accuracy": 0.3429312227074236,
+    "final_validation_character_accuracy": 0.1876981610653139
+  },
+  "TEST SET PERFORMANCE": {
+    "character_accuracy": 0.11024096385542168,
+    "full_plate_accuracy": 0.0,
+    "mean_edit_distance": 8.63855421686747,
+    "correct_plate_count": 0
+  },
+  "SYSTEM CAPABILITIES": [
+    "Real-time single-image inference",
+    "Batch inference",
+    "Vehicle tracking",
+    "Duplicate detection",
+    "Parking occupancy estimation",
+    "Location intelligence",
+    "Model export to PT / H5 / TorchScript"
+  ],
+  "DELIVERABLES": [
+    "c:\\Users\\Kavya\\OneDrive\\Desktop\\number_plate\\models\\best_number_plate_recognizer.pt",
+    "c:\\Users\\Kavya\\OneDrive\\Desktop\\number_plate\\models\\number_plate_recognizer.pt",
+    "c:\\Users\\Kavya\\OneDrive\\Desktop\\number_plate\\models\\number_plate_recognizer.h5",
+    "c:\\Users\\Kavya\\OneDrive\\Desktop\\number_plate\\models\\number_plate_recognizer_saved_model\\model.ts",
+    "c:\\Users\\Kavya\\OneDrive\\Desktop\\number_plate\\artifacts\\metadata\\training_history.json",
+    "c:\\Users\\Kavya\\OneDrive\\Desktop\\number_plate\\artifacts\\metadata\\split_manifest.csv",
+    "c:\\Users\\Kavya\\OneDrive\\Desktop\\number_plate\\artifacts\\metadata\\annotations.json",
+    "c:\\Users\\Kavya\\OneDrive\\Desktop\\number_plate\\outputs\\prediction_results.png",
+    "c:\\Users\\Kavya\\OneDrive\\Desktop\\number_plate\\outputs\\performance_distribution.png",
+    "c:\\Users\\Kavya\\OneDrive\\Desktop\\number_plate\\outputs\\parking_log.csv",
+    "c:\\Users\\Kavya\\OneDrive\\Desktop\\number_plate\\outputs\\parking_log.json"
+  ],
+  "INFERENCE STATISTICS": {
+    "batch_size": 32,
+    "avg_batch_time_sec": 0.15741771000029986,
+    "time_per_image_ms": 4.91930343750937,
+    "throughput_images_per_sec": 203.28081255875875,
+    "max_gpu_memory_mb": 568.79
+  },
+  "GPU STATUS": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "gpu_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "gpu_vram_gb": 6.0,
+    "driver_cuda": "13.1",
+    "torch_cuda": "12.8",
+    "torch_cudnn": 91900,
+    "tensorflow_version": "2.18.0",
+    "tensorflow_gpu_devices": [],
+    "torch_device_count": 1,
+    "mixed_precision": "torch.cuda.amp + float32 high matmul",
+    "tf_native_windows_gpu_unavailable": true
+  }
+}

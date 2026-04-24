@@ -1,0 +1,998 @@
+[
+  {
+    "plate":"AP03BM7536",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T21:39:25.028",
+    "entry_time":"2026-04-23T21:39:25.028"
+  },
+  {
+    "plate":"AA03AA4333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T21:40:25.028",
+    "entry_time":"2026-04-23T21:40:25.028"
+  },
+  {
+    "plate":"AP03BP6336",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T21:41:25.028",
+    "entry_time":"2026-04-23T21:41:25.028"
+  },
+  {
+    "plate":"AA03AM4333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T21:42:25.028",
+    "entry_time":"2026-04-23T21:42:25.028"
+  },
+  {
+    "plate":"AA03AS3232",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T21:43:25.028",
+    "entry_time":"2026-04-23T21:43:25.028"
+  },
+  {
+    "plate":"AP33PT4443",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T21:44:25.028",
+    "entry_time":"2026-04-23T21:44:25.028"
+  },
+  {
+    "plate":"MH66PP6536",
+    "zone":"South Wing",
+    "timestamp":"2026-04-23T21:45:25.028",
+    "entry_time":"2026-04-23T21:45:25.028"
+  },
+  {
+    "plate":"AP03BM4336",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T21:46:25.028",
+    "entry_time":"2026-04-23T21:46:25.028"
+  },
+  {
+    "plate":"AA01AS3222",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T21:47:25.028",
+    "entry_time":"2026-04-23T21:47:25.028"
+  },
+  {
+    "plate":"AA01AS3333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T21:48:25.028",
+    "entry_time":"2026-04-23T21:48:25.028"
+  },
+  {
+    "plate":"AP03BM4536",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T21:49:25.028",
+    "entry_time":"2026-04-23T21:49:25.028"
+  },
+  {
+    "plate":"AP33PT4546",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T21:50:25.028",
+    "entry_time":"2026-04-23T21:50:25.028"
+  },
+  {
+    "plate":"AA03AM3333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T21:51:25.028",
+    "entry_time":"2026-04-23T21:51:25.028"
+  },
+  {
+    "plate":"AP33PT4336",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T21:52:25.028",
+    "entry_time":"2026-04-23T21:52:25.028"
+  },
+  {
+    "plate":"AP33BP4333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T21:53:25.028",
+    "entry_time":"2026-04-23T21:53:25.028"
+  },
+  {
+    "plate":"AP33PP4333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T21:54:25.028",
+    "entry_time":"2026-04-23T21:54:25.028"
+  },
+  {
+    "plate":"AA03AA3333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T21:55:25.028",
+    "entry_time":"2026-04-23T21:55:25.028"
+  },
+  {
+    "plate":"AA03AA3333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T21:56:25.028",
+    "entry_time":"2026-04-23T21:56:25.028"
+  },
+  {
+    "plate":"AA01AM3333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T21:57:25.028",
+    "entry_time":"2026-04-23T21:57:25.028"
+  },
+  {
+    "plate":"AP03BM7536",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T21:58:25.028",
+    "entry_time":"2026-04-23T21:58:25.028"
+  },
+  {
+    "plate":"AP33BT4536",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T21:59:25.028",
+    "entry_time":"2026-04-23T21:59:25.028"
+  },
+  {
+    "plate":"AP33BT4336",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:00:25.028",
+    "entry_time":"2026-04-23T22:00:25.028"
+  },
+  {
+    "plate":"AP33PP6336",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:01:25.028",
+    "entry_time":"2026-04-23T22:01:25.028"
+  },
+  {
+    "plate":"AP33PM4443",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:02:25.028",
+    "entry_time":"2026-04-23T22:02:25.028"
+  },
+  {
+    "plate":"AA03AS4333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:03:25.028",
+    "entry_time":"2026-04-23T22:03:25.028"
+  },
+  {
+    "plate":"AP33BM4336",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:04:25.028",
+    "entry_time":"2026-04-23T22:04:25.028"
+  },
+  {
+    "plate":"AA03AS3233",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:05:25.028",
+    "entry_time":"2026-04-23T22:05:25.028"
+  },
+  {
+    "plate":"AA03PM4533",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:06:25.028",
+    "entry_time":"2026-04-23T22:06:25.028"
+  },
+  {
+    "plate":"AP03AP4333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:07:25.028",
+    "entry_time":"2026-04-23T22:07:25.028"
+  },
+  {
+    "plate":"AP33BT4536",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:08:25.028",
+    "entry_time":"2026-04-23T22:08:25.028"
+  },
+  {
+    "plate":"AA03AS3333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:09:25.028",
+    "entry_time":"2026-04-23T22:09:25.028"
+  },
+  {
+    "plate":"AA03AM3233",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:10:25.028",
+    "entry_time":"2026-04-23T22:10:25.028"
+  },
+  {
+    "plate":"AA01AS3232",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:11:25.028",
+    "entry_time":"2026-04-23T22:11:25.028"
+  },
+  {
+    "plate":"MH22PW6726",
+    "zone":"South Wing",
+    "timestamp":"2026-04-23T22:12:25.028",
+    "entry_time":"2026-04-23T22:12:25.028"
+  },
+  {
+    "plate":"AP33BP6336",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:13:25.028",
+    "entry_time":"2026-04-23T22:13:25.028"
+  },
+  {
+    "plate":"AA01HP6533",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:14:25.028",
+    "entry_time":"2026-04-23T22:14:25.028"
+  },
+  {
+    "plate":"AP33BM4747",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:15:25.028",
+    "entry_time":"2026-04-23T22:15:25.028"
+  },
+  {
+    "plate":"AP03BM4533",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:16:25.028",
+    "entry_time":"2026-04-23T22:16:25.028"
+  },
+  {
+    "plate":"AA01AM3333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:17:25.028",
+    "entry_time":"2026-04-23T22:17:25.028"
+  },
+  {
+    "plate":"AAS3AS4333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:18:25.028",
+    "entry_time":"2026-04-23T22:18:25.028"
+  },
+  {
+    "plate":"AA03AS4232",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:19:25.028",
+    "entry_time":"2026-04-23T22:19:25.028"
+  },
+  {
+    "plate":"AA01AS3333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:20:25.028",
+    "entry_time":"2026-04-23T22:20:25.028"
+  },
+  {
+    "plate":"AA01AM4333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:21:25.028",
+    "entry_time":"2026-04-23T22:21:25.028"
+  },
+  {
+    "plate":"AP03MP7336",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:22:25.028",
+    "entry_time":"2026-04-23T22:22:25.028"
+  },
+  {
+    "plate":"AP03AM4747",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:23:25.028",
+    "entry_time":"2026-04-23T22:23:25.028"
+  },
+  {
+    "plate":"AA03PM4533",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:24:25.028",
+    "entry_time":"2026-04-23T22:24:25.028"
+  },
+  {
+    "plate":"AA01AP3333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:25:25.028",
+    "entry_time":"2026-04-23T22:25:25.028"
+  },
+  {
+    "plate":"AA01AS5535",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:26:25.028",
+    "entry_time":"2026-04-23T22:26:25.028"
+  },
+  {
+    "plate":"AA01AP3333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:27:25.028",
+    "entry_time":"2026-04-23T22:27:25.028"
+  },
+  {
+    "plate":"AA01AS3222",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:28:25.028",
+    "entry_time":"2026-04-23T22:28:25.028"
+  },
+  {
+    "plate":"AA03AP3333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:29:25.028",
+    "entry_time":"2026-04-23T22:29:25.028"
+  },
+  {
+    "plate":"AP31PP4336",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:30:25.028",
+    "entry_time":"2026-04-23T22:30:25.028"
+  },
+  {
+    "plate":"AP33BT6336",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:31:25.028",
+    "entry_time":"2026-04-23T22:31:25.028"
+  },
+  {
+    "plate":"AA01AS5333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:32:25.028",
+    "entry_time":"2026-04-23T22:32:25.028"
+  },
+  {
+    "plate":"AP03BP7736",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:33:25.028",
+    "entry_time":"2026-04-23T22:33:25.028"
+  },
+  {
+    "plate":"AP33PT4336",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:34:25.028",
+    "entry_time":"2026-04-23T22:34:25.028"
+  },
+  {
+    "plate":"AA03AS3233",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:35:25.028",
+    "entry_time":"2026-04-23T22:35:25.028"
+  },
+  {
+    "plate":"AA03AS4533",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:36:25.028",
+    "entry_time":"2026-04-23T22:36:25.028"
+  },
+  {
+    "plate":"AA01AM3333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:37:25.028",
+    "entry_time":"2026-04-23T22:37:25.028"
+  },
+  {
+    "plate":"AA01AM1330",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:38:25.028",
+    "entry_time":"2026-04-23T22:38:25.028"
+  },
+  {
+    "plate":"AP03BM7727",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:39:25.028",
+    "entry_time":"2026-04-23T22:39:25.028"
+  },
+  {
+    "plate":"AA33PM4333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:40:25.028",
+    "entry_time":"2026-04-23T22:40:25.028"
+  },
+  {
+    "plate":"AA03AS4535",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:41:25.028",
+    "entry_time":"2026-04-23T22:41:25.028"
+  },
+  {
+    "plate":"AP33PT4333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:42:25.028",
+    "entry_time":"2026-04-23T22:42:25.028"
+  },
+  {
+    "plate":"AP33BP4333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:43:25.028",
+    "entry_time":"2026-04-23T22:43:25.028"
+  },
+  {
+    "plate":"AP33DT6536",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:44:25.028",
+    "entry_time":"2026-04-23T22:44:25.028"
+  },
+  {
+    "plate":"AA01AS3222",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:45:25.028",
+    "entry_time":"2026-04-23T22:45:25.028"
+  },
+  {
+    "plate":"AA01HP3333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:46:25.028",
+    "entry_time":"2026-04-23T22:46:25.028"
+  },
+  {
+    "plate":"AA01AP3332",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:47:25.028",
+    "entry_time":"2026-04-23T22:47:25.028"
+  },
+  {
+    "plate":"AA03AP4333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:48:25.028",
+    "entry_time":"2026-04-23T22:48:25.028"
+  },
+  {
+    "plate":"AP33PT4336",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:49:25.028",
+    "entry_time":"2026-04-23T22:49:25.028"
+  },
+  {
+    "plate":"AA01AP3333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:50:25.028",
+    "entry_time":"2026-04-23T22:50:25.028"
+  },
+  {
+    "plate":"AP03BP6336",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:51:25.028",
+    "entry_time":"2026-04-23T22:51:25.028"
+  },
+  {
+    "plate":"AP33PT4336",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:52:25.028",
+    "entry_time":"2026-04-23T22:52:25.028"
+  },
+  {
+    "plate":"AA01AM4333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:53:25.028",
+    "entry_time":"2026-04-23T22:53:25.028"
+  },
+  {
+    "plate":"AP33BM4536",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:54:25.028",
+    "entry_time":"2026-04-23T22:54:25.028"
+  },
+  {
+    "plate":"AA03AP4333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:55:25.028",
+    "entry_time":"2026-04-23T22:55:25.028"
+  },
+  {
+    "plate":"AP03BM4536",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:56:25.028",
+    "entry_time":"2026-04-23T22:56:25.028"
+  },
+  {
+    "plate":"AP33PT4336",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:57:25.028",
+    "entry_time":"2026-04-23T22:57:25.028"
+  },
+  {
+    "plate":"AP33PW4443",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:58:25.028",
+    "entry_time":"2026-04-23T22:58:25.028"
+  },
+  {
+    "plate":"AA03AP4332",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T22:59:25.028",
+    "entry_time":"2026-04-23T22:59:25.028"
+  },
+  {
+    "plate":"AA03AP4333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:00:25.028",
+    "entry_time":"2026-04-23T23:00:25.028"
+  },
+  {
+    "plate":"AP03BM7536",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:01:25.028",
+    "entry_time":"2026-04-23T23:01:25.028"
+  },
+  {
+    "plate":"AA03AS4232",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:02:25.028",
+    "entry_time":"2026-04-23T23:02:25.028"
+  },
+  {
+    "plate":"AA01AM1533",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:03:25.028",
+    "entry_time":"2026-04-23T23:03:25.028"
+  },
+  {
+    "plate":"AP33BT4336",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:04:25.028",
+    "entry_time":"2026-04-23T23:04:25.028"
+  },
+  {
+    "plate":"AA33PM4433",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:05:25.028",
+    "entry_time":"2026-04-23T23:05:25.028"
+  },
+  {
+    "plate":"AA01AS3232",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:06:25.028",
+    "entry_time":"2026-04-23T23:06:25.028"
+  },
+  {
+    "plate":"AP33BM4722",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:07:25.028",
+    "entry_time":"2026-04-23T23:07:25.028"
+  },
+  {
+    "plate":"AA01AP3535",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:08:25.028",
+    "entry_time":"2026-04-23T23:08:25.028"
+  },
+  {
+    "plate":"AA03AS4533",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:09:25.028",
+    "entry_time":"2026-04-23T23:09:25.028"
+  },
+  {
+    "plate":"AP33BM4533",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:10:25.028",
+    "entry_time":"2026-04-23T23:10:25.028"
+  },
+  {
+    "plate":"AP33PW4336",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:11:25.028",
+    "entry_time":"2026-04-23T23:11:25.028"
+  },
+  {
+    "plate":"AA01AM1333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:12:25.028",
+    "entry_time":"2026-04-23T23:12:25.028"
+  },
+  {
+    "plate":"AP33BM4333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:13:25.028",
+    "entry_time":"2026-04-23T23:13:25.028"
+  },
+  {
+    "plate":"AA33PM3333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:14:25.028",
+    "entry_time":"2026-04-23T23:14:25.028"
+  },
+  {
+    "plate":"AA01AS3232",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:15:25.028",
+    "entry_time":"2026-04-23T23:15:25.028"
+  },
+  {
+    "plate":"AA01AS3333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:16:25.028",
+    "entry_time":"2026-04-23T23:16:25.028"
+  },
+  {
+    "plate":"AA03AS3233",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:17:25.028",
+    "entry_time":"2026-04-23T23:17:25.028"
+  },
+  {
+    "plate":"AA01SS3232",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:18:25.028",
+    "entry_time":"2026-04-23T23:18:25.028"
+  },
+  {
+    "plate":"AA01AP3333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:19:25.028",
+    "entry_time":"2026-04-23T23:19:25.028"
+  },
+  {
+    "plate":"AA01AP5533",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:20:25.028",
+    "entry_time":"2026-04-23T23:20:25.028"
+  },
+  {
+    "plate":"AP33BM4544",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:21:25.028",
+    "entry_time":"2026-04-23T23:21:25.028"
+  },
+  {
+    "plate":"AP33PT4333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:22:25.028",
+    "entry_time":"2026-04-23T23:22:25.028"
+  },
+  {
+    "plate":"AA01AM3333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:23:25.028",
+    "entry_time":"2026-04-23T23:23:25.028"
+  },
+  {
+    "plate":"MH22PP6626",
+    "zone":"South Wing",
+    "timestamp":"2026-04-23T23:24:25.028",
+    "entry_time":"2026-04-23T23:24:25.028"
+  },
+  {
+    "plate":"AA01AS3222",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:25:25.028",
+    "entry_time":"2026-04-23T23:25:25.028"
+  },
+  {
+    "plate":"AP33BT4736",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:26:25.028",
+    "entry_time":"2026-04-23T23:26:25.028"
+  },
+  {
+    "plate":"AP33BT4536",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:27:25.028",
+    "entry_time":"2026-04-23T23:27:25.028"
+  },
+  {
+    "plate":"AP33PT4333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:28:25.028",
+    "entry_time":"2026-04-23T23:28:25.028"
+  },
+  {
+    "plate":"AA01PM3333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:29:25.028",
+    "entry_time":"2026-04-23T23:29:25.028"
+  },
+  {
+    "plate":"AP03BM7727",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:30:25.028",
+    "entry_time":"2026-04-23T23:30:25.028"
+  },
+  {
+    "plate":"AP33PT4536",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:31:25.028",
+    "entry_time":"2026-04-23T23:31:25.028"
+  },
+  {
+    "plate":"AA01AP3533",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:32:25.028",
+    "entry_time":"2026-04-23T23:32:25.028"
+  },
+  {
+    "plate":"AA01AS5532",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:33:25.028",
+    "entry_time":"2026-04-23T23:33:25.028"
+  },
+  {
+    "plate":"AA01AS4332",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:34:25.028",
+    "entry_time":"2026-04-23T23:34:25.028"
+  },
+  {
+    "plate":"AP33BM4746",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:35:25.028",
+    "entry_time":"2026-04-23T23:35:25.028"
+  },
+  {
+    "plate":"AP03BM4536",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:36:25.028",
+    "entry_time":"2026-04-23T23:36:25.028"
+  },
+  {
+    "plate":"AP03AP4336",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:37:25.028",
+    "entry_time":"2026-04-23T23:37:25.028"
+  },
+  {
+    "plate":"AA01AS3535",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:38:25.028",
+    "entry_time":"2026-04-23T23:38:25.028"
+  },
+  {
+    "plate":"AP33BM4536",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:39:25.028",
+    "entry_time":"2026-04-23T23:39:25.028"
+  },
+  {
+    "plate":"AP03BP7536",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:40:25.028",
+    "entry_time":"2026-04-23T23:40:25.028"
+  },
+  {
+    "plate":"AP33BP6336",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:41:25.028",
+    "entry_time":"2026-04-23T23:41:25.028"
+  },
+  {
+    "plate":"AA03AS3233",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:42:25.028",
+    "entry_time":"2026-04-23T23:42:25.028"
+  },
+  {
+    "plate":"AA03AM4333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:43:25.028",
+    "entry_time":"2026-04-23T23:43:25.028"
+  },
+  {
+    "plate":"AA03PM4533",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:44:25.028",
+    "entry_time":"2026-04-23T23:44:25.028"
+  },
+  {
+    "plate":"AP33BP4336",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:45:25.028",
+    "entry_time":"2026-04-23T23:45:25.028"
+  },
+  {
+    "plate":"AP33PT4336",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:46:25.028",
+    "entry_time":"2026-04-23T23:46:25.028"
+  },
+  {
+    "plate":"AA03AS3232",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:47:25.028",
+    "entry_time":"2026-04-23T23:47:25.028"
+  },
+  {
+    "plate":"AA01SP3232",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:48:25.028",
+    "entry_time":"2026-04-23T23:48:25.028"
+  },
+  {
+    "plate":"AP33BM4536",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:49:25.028",
+    "entry_time":"2026-04-23T23:49:25.028"
+  },
+  {
+    "plate":"AP33BM4536",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:50:25.028",
+    "entry_time":"2026-04-23T23:50:25.028"
+  },
+  {
+    "plate":"AA01AS5532",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:51:25.028",
+    "entry_time":"2026-04-23T23:51:25.028"
+  },
+  {
+    "plate":"AP33BT6536",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:52:25.028",
+    "entry_time":"2026-04-23T23:52:25.028"
+  },
+  {
+    "plate":"AA01AM4333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:53:25.028",
+    "entry_time":"2026-04-23T23:53:25.028"
+  },
+  {
+    "plate":"AP33BP6333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:54:25.028",
+    "entry_time":"2026-04-23T23:54:25.028"
+  },
+  {
+    "plate":"AA01AP3232",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:55:25.028",
+    "entry_time":"2026-04-23T23:55:25.028"
+  },
+  {
+    "plate":"AA03AM4333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:56:25.028",
+    "entry_time":"2026-04-23T23:56:25.028"
+  },
+  {
+    "plate":"AP33PT4546",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:57:25.028",
+    "entry_time":"2026-04-23T23:57:25.028"
+  },
+  {
+    "plate":"AP33BM4536",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:58:25.028",
+    "entry_time":"2026-04-23T23:58:25.028"
+  },
+  {
+    "plate":"AA02SM4232",
+    "zone":"North Wing",
+    "timestamp":"2026-04-23T23:59:25.028",
+    "entry_time":"2026-04-23T23:59:25.028"
+  },
+  {
+    "plate":"AA03AA4333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-24T00:00:25.028",
+    "entry_time":"2026-04-24T00:00:25.028"
+  },
+  {
+    "plate":"AA53PM4533",
+    "zone":"North Wing",
+    "timestamp":"2026-04-24T00:01:25.028",
+    "entry_time":"2026-04-24T00:01:25.028"
+  },
+  {
+    "plate":"AP33BP4333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-24T00:02:25.028",
+    "entry_time":"2026-04-24T00:02:25.028"
+  },
+  {
+    "plate":"MH22PW6626",
+    "zone":"North Wing",
+    "timestamp":"2026-04-24T00:03:25.028",
+    "entry_time":"2026-04-24T00:03:25.028"
+  },
+  {
+    "plate":"AP33BP4333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-24T00:04:25.028",
+    "entry_time":"2026-04-24T00:04:25.028"
+  },
+  {
+    "plate":"AP33BM4536",
+    "zone":"North Wing",
+    "timestamp":"2026-04-24T00:05:25.028",
+    "entry_time":"2026-04-24T00:05:25.028"
+  },
+  {
+    "plate":"AA01P53233",
+    "zone":"North Wing",
+    "timestamp":"2026-04-24T00:06:25.028",
+    "entry_time":"2026-04-24T00:06:25.028"
+  },
+  {
+    "plate":"AP33BP6336",
+    "zone":"North Wing",
+    "timestamp":"2026-04-24T00:07:25.028",
+    "entry_time":"2026-04-24T00:07:25.028"
+  },
+  {
+    "plate":"AP33BP4333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-24T00:08:25.028",
+    "entry_time":"2026-04-24T00:08:25.028"
+  },
+  {
+    "plate":"AA01AM3332",
+    "zone":"North Wing",
+    "timestamp":"2026-04-24T00:09:25.028",
+    "entry_time":"2026-04-24T00:09:25.028"
+  },
+  {
+    "plate":"AA03AP4333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-24T00:10:25.028",
+    "entry_time":"2026-04-24T00:10:25.028"
+  },
+  {
+    "plate":"AA01P23222",
+    "zone":"North Wing",
+    "timestamp":"2026-04-24T00:11:25.028",
+    "entry_time":"2026-04-24T00:11:25.028"
+  },
+  {
+    "plate":"MH26HP6666",
+    "zone":"South Wing",
+    "timestamp":"2026-04-24T00:12:25.028",
+    "entry_time":"2026-04-24T00:12:25.028"
+  },
+  {
+    "plate":"AA03AS4233",
+    "zone":"North Wing",
+    "timestamp":"2026-04-24T00:13:25.028",
+    "entry_time":"2026-04-24T00:13:25.028"
+  },
+  {
+    "plate":"AA01AS5232",
+    "zone":"North Wing",
+    "timestamp":"2026-04-24T00:14:25.028",
+    "entry_time":"2026-04-24T00:14:25.028"
+  },
+  {
+    "plate":"AA01AM1333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-24T00:15:25.028",
+    "entry_time":"2026-04-24T00:15:25.028"
+  },
+  {
+    "plate":"AA03AP4333",
+    "zone":"North Wing",
+    "timestamp":"2026-04-24T00:16:25.028",
+    "entry_time":"2026-04-24T00:16:25.028"
+  },
+  {
+    "plate":"AA01AS5222",
+    "zone":"North Wing",
+    "timestamp":"2026-04-24T00:17:25.028",
+    "entry_time":"2026-04-24T00:17:25.028"
+  },
+  {
+    "plate":"AP33PT4536",
+    "zone":"North Wing",
+    "timestamp":"2026-04-24T00:18:25.028",
+    "entry_time":"2026-04-24T00:18:25.028"
+  },
+  {
+    "plate":"AP03BM7536",
+    "zone":"North Wing",
+    "timestamp":"2026-04-24T00:19:25.028",
+    "entry_time":"2026-04-24T00:19:25.028"
+  },
+  {
+    "plate":"AP03BM7336",
+    "zone":"North Wing",
+    "timestamp":"2026-04-24T00:20:25.028",
+    "entry_time":"2026-04-24T00:20:25.028"
+  },
+  {
+    "plate":"AA03AS3233",
+    "zone":"North Wing",
+    "timestamp":"2026-04-24T00:21:25.028",
+    "entry_time":"2026-04-24T00:21:25.028"
+  },
+  {
+    "plate":"AP44PW4444",
+    "zone":"North Wing",
+    "timestamp":"2026-04-24T00:22:25.028",
+    "entry_time":"2026-04-24T00:22:25.028"
+  },
+  {
+    "plate":"AP03BM7726",
+    "zone":"North Wing",
+    "timestamp":"2026-04-24T00:23:25.028",
+    "entry_time":"2026-04-24T00:23:25.028"
+  },
+  {
+    "plate":"AA01AP3532",
+    "zone":"North Wing",
+    "timestamp":"2026-04-24T00:24:25.028",
+    "entry_time":"2026-04-24T00:24:25.028"
+  }
+]
